@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "213075062809",
+    "project_id": "realtalk-418c6",
+    "storage_bucket": "realtalk-418c6.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213075062809:android:21adbe8ba83e07e3dc7a88",
+        "android_client_info": {
+          "package_name": "com.realtalk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "213075062809-64plmj5orlnceu4d106ii1ach3t17esl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMo7FI0ORFoTeygDX1VMGDNlmaX9aJJrc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "213075062809-64plmj5orlnceu4d106ii1ach3t17esl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
